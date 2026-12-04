@@ -1,6 +1,6 @@
 cask "nexus" do
-  version "2.1.1"
-  sha256 "ae46335ff93ab48345d3473a4015d20705bc1022fa8eb9c30fd894951e1339b9"
+  version "2.2.0"
+  sha256 "56f09ba5c7cd7701257d23a736f50e5b56037e517d4ff34f16d2404289a48bb3"
 
   url "https://github.com/youseonghyeon/nexus/releases/download/v#{version}/Nexus-#{version}.zip"
   name "Nexus"
